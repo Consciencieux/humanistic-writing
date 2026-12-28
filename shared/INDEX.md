@@ -11,7 +11,7 @@
 | 角度、素材、细节、解释中间层与数据意义 | [内容](standards/content.md) | CONTENT-01～CONTENT-07 |
 | 先后关系、段落职责、开头结尾与篇幅 | [组织](standards/organization.md) | ORG-01～ORG-05、ORG-07 |
 | 文章主标题、小标题与 14 项标题禁令 | [标题](standards/titles.md) | ORG-06、ORG-08 |
-| 成文与语言审核、直接禁止表演性表达 | [语言](standards/prose.md) | PROSE-01～PROSE-14、PROSE-16 |
+| 成文与语言审核、直接禁止表演性表达 | [语言](standards/prose.md) | PROSE-01～PROSE-14、PROSE-16～PROSE-17 |
 | 依据、因果、比较、结论与求解程度 | [推理](standards/reasoning.md) | LOGIC-01～LOGIC-05 |
 | 作者、人物、视角、口头与正式语域 | [声音](standards/voice.md) | VOICE-01～VOICE-07 |
 | 材料范围、事实、引用与来源关系 | [来源](standards/sources.md) | SRC-01～SRC-06 |
@@ -27,6 +27,7 @@
 | --- | --- |
 | “有思考”应展开什么 | [内容重心](standards/content.md#content-01)、[解释中间层](standards/content.md#content-06)、[理由与结论](standards/reasoning.md#logic-02) |
 | 术语、数字与结论只是罗列 | [解释中间层](standards/content.md#content-06)、[术语和数据](standards/content.md#content-07) |
+| 装饰性间隔号、标签拼凑与信息取舍 | [内容取舍](core.md#core-03)、[语言禁令](standards/prose.md#prose-17) |
 | 演讲是否适合听众、论文风格是否准确 | [口头表达](standards/voice.md#voice-06)、[正式表达](standards/voice.md#voice-07) |
 | 表演性幽默、口语、引号、标题钩子 | [直接禁令](standards/prose.md#prose-09)、[标题禁令](standards/titles.md#org-08) |
 | 主标题与章节如何命名、提炼与控制长度 | [内容命名](standards/titles.md#org-06)、[完整标题禁令](standards/titles.md#org-08) |
